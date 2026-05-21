@@ -1,0 +1,2 @@
+# Agents Skills — 共享 skill 本体
+# 被 ~/.workbuddy/skills/ 和 ~/.hermes/skills/ 通过 symlink 引用
